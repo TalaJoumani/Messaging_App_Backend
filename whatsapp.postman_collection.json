@@ -1,0 +1,1637 @@
+{
+  "info": {
+    "_postman_id": "4e03d5a8-f95e-4fd7-a949-b34a86811e4c",
+    "name": "whatsapp",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50161166",
+    "_collection_link": "https://go.postman.co/collection/50161166-4e03d5a8-f95e-4fd7-a949-b34a86811e4c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "register1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "tala",
+              "type": "text",
+              "uuid": "4589191f-276c-48c4-b7fc-fef05d6b4bdf"
+            },
+            {
+              "key": "brith",
+              "value": "2005-9-27",
+              "type": "text",
+              "uuid": "8e433ca5-6266-4769-a39c-a146123e03ca"
+            },
+            {
+              "key": "phone",
+              "value": "0937464500",
+              "type": "text",
+              "uuid": "404fc3c2-20d1-4b92-899c-f1ebb46a33fc"
+            },
+            {
+              "key": "status",
+              "value": "my account1",
+              "type": "text",
+              "uuid": "e7d89a6a-febe-4f82-b303-28d3ed49dca8"
+            },
+            {
+              "key": "password",
+              "value": "1234567",
+              "type": "text",
+              "uuid": "83b9b314-9414-47d3-a690-94e555b6f79a"
+            },
+            {
+              "key": "profile_photo",
+              "type": "file",
+              "uuid": "17b66ad5-9509-425e-82a7-da49c8984d7d",
+              "src": "postman-cloud:///1f12bae9-e1d4-4be0-9ab8-17a3be47bd4e"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/register",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register2",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "manal",
+              "type": "text",
+              "uuid": "4589191f-276c-48c4-b7fc-fef05d6b4bdf"
+            },
+            {
+              "key": "brith",
+              "value": "2005-9-27",
+              "type": "text",
+              "uuid": "8e433ca5-6266-4769-a39c-a146123e03ca"
+            },
+            {
+              "key": "phone",
+              "value": "0937464505",
+              "type": "text",
+              "uuid": "404fc3c2-20d1-4b92-899c-f1ebb46a33fc"
+            },
+            {
+              "key": "status",
+              "value": "my account1",
+              "type": "text",
+              "uuid": "e7d89a6a-febe-4f82-b303-28d3ed49dca8"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "83b9b314-9414-47d3-a690-94e555b6f79a"
+            },
+            {
+              "key": "profile_photo",
+              "type": "file",
+              "uuid": "17b66ad5-9509-425e-82a7-da49c8984d7d",
+              "src": "postman-cloud:///1f121819-39a5-4960-bad0-b39d280f9c65"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/register",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register3",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "fared",
+              "type": "text",
+              "uuid": "4589191f-276c-48c4-b7fc-fef05d6b4bdf"
+            },
+            {
+              "key": "brith",
+              "value": "2005-9-27",
+              "type": "text",
+              "uuid": "8e433ca5-6266-4769-a39c-a146123e03ca"
+            },
+            {
+              "key": "phone",
+              "value": "0931404805",
+              "type": "text",
+              "uuid": "404fc3c2-20d1-4b92-899c-f1ebb46a33fc"
+            },
+            {
+              "key": "status",
+              "value": "my account1",
+              "type": "text",
+              "uuid": "e7d89a6a-febe-4f82-b303-28d3ed49dca8"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "83b9b314-9414-47d3-a690-94e555b6f79a"
+            },
+            {
+              "key": "profile_photo",
+              "type": "file",
+              "uuid": "17b66ad5-9509-425e-82a7-da49c8984d7d",
+              "src": "postman-cloud:///1f121819-39a5-4960-bad0-b39d280f9c65"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/register",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show profile photo",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/storage/users/b2a1b3e1-b560-45b4-9894-bb630d0b8a35.jpg",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "storage",
+            "users",
+            "b2a1b3e1-b560-45b4-9894-bb630d0b8a35.jpg"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login1",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "password",
+              "value": "1234567",
+              "type": "text",
+              "uuid": "251e681c-e805-4d33-bc38-233ddbe53dad"
+            },
+            {
+              "key": "phone",
+              "value": "0937464500",
+              "type": "text",
+              "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login2",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "password",
+              "value": "20055",
+              "type": "text",
+              "uuid": "251e681c-e805-4d33-bc38-233ddbe53dad"
+            },
+            {
+              "key": "phone",
+              "value": "0931404805",
+              "type": "text",
+              "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login3",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "password",
+              "value": "12345",
+              "type": "text",
+              "uuid": "251e681c-e805-4d33-bc38-233ddbe53dad"
+            },
+            {
+              "key": "phone",
+              "value": "0937464505",
+              "type": "text",
+              "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create chat private",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"type_chat\":\"private\",\r\n    \"user_ids\":[2]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/createChat",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "createChat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "send message private",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "chat_id",
+              "value": "1",
+              "type": "text",
+              "uuid": "272867a6-638e-4b24-a21a-b491164e6747"
+            },
+            {
+              "key": "user_receiver",
+              "value": "2",
+              "type": "text",
+              "uuid": "2d41220f-6437-4164-90e3-a27b804200ef"
+            },
+            {
+              "key": "text",
+              "value": "how are you?",
+              "type": "text",
+              "uuid": "5e47ed93-fcd1-456a-b6ab-303b8877ab02"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/sendMessage",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sendMessage"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show message private",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5|THzGiqB12RAHfUOaDzVqSITfIWmVTqrZRZzYpeqe08987bc0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/indexMessage?chat_id=1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "indexMessage"
+          ],
+          "query": [
+            {
+              "key": "chat_id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create Chat group",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"type_chat\":\"group\",\r\n    \"name\":\"fhfjyt\",\r\n    \"user_ids\": [2,3]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/createChat",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "createChat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "send Message group",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "chat_id",
+              "value": "2",
+              "type": "text",
+              "uuid": "e96eeebb-bd24-436f-8d57-e1f18ff0398f"
+            },
+            {
+              "key": "text",
+              "value": "i`m tala",
+              "type": "text",
+              "uuid": "62f6b459-a68d-47f1-b9c5-517581afd959"
+            },
+            {
+              "key": "user_receiver",
+              "value": "null",
+              "type": "text",
+              "uuid": "524777ae-36d6-4032-8454-93fafac8e798",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/sendMessage",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sendMessage"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show Message group",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/indexMessage?chat_id=2",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "indexMessage"
+          ],
+          "query": [
+            {
+              "key": "chat_id",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add reaction for message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5|THzGiqB12RAHfUOaDzVqSITfIWmVTqrZRZzYpeqe08987bc0",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "4",
+              "type": "text",
+              "uuid": "1603edb2-2b71-4f38-b18c-7377d5de9cb8"
+            },
+            {
+              "key": "model",
+              "value": "message",
+              "type": "text",
+              "uuid": "5eb165c1-9164-4369-b447-9519e6116a9b"
+            },
+            {
+              "key": "type",
+              "value": "love",
+              "type": "text",
+              "uuid": "24f21b0f-4d38-439b-b5aa-c6f3447341ee"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/addRec",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addRec"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add Story",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "a421b581-a04c-4528-98a3-bb08efe0c549",
+              "src": "postman-cloud:///1f12e274-4d68-4df0-bd80-3f49d62208f3"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/addStory",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addStory"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show story",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/indexStories",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "indexStories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "hiden Story",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/hideStory?id=4",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "hideStory"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "4",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add reaction for story",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "3",
+              "type": "text",
+              "uuid": "fb60d2ec-71f1-4ea5-a00a-74a4eaf2f9ad"
+            },
+            {
+              "key": "model",
+              "value": "story",
+              "type": "text",
+              "uuid": "e26e2e5b-61b3-48d9-8e83-ccfc2c24475f"
+            },
+            {
+              "key": "type",
+              "value": "haha",
+              "type": "text",
+              "uuid": "952d5745-0576-4afa-bf3b-483e43dfb1ab"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/addRec",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addRec"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show chat",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/indexChat",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "indexChat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete chat",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/deleteChat?id=1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "deleteChat"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "leave chat",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/leaveChat?id=1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "leaveChat"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "search chat",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/searchChat?name=manal",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "searchChat"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "manal",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update chat (name of group)",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/updateChat?id=3&name=family",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "updateChat"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "3",
+              "type": "text"
+            },
+            {
+              "key": "name",
+              "value": "family",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "text",
+              "value": "farrrreed",
+              "type": "text",
+              "uuid": "cd49ca73-ef2d-4b52-90ed-c265079ddd95"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/updateMessage?id=1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "updateMessage"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "search message",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/searchMessage?chat_id=1&keyWord=how are you?",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "searchMessage"
+          ],
+          "query": [
+            {
+              "key": "chat_id",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "keyWord",
+              "value": "how are you?",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/deleteProfile",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "deleteProfile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "index All Profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/indexProfile",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "indexProfile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show specific profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/profile?id=3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "profile"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "show my profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/profile",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "profile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|Cn2ZWFd1UEBLkEA1iXBHIYN2uL8qkOiVsWoouy79ee62a29f",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "manal",
+              "type": "text",
+              "uuid": "34664c05-87ce-4c90-8707-b357bff5fbad",
+              "disabled": true
+            },
+            {
+              "key": "brith",
+              "value": "1975-9-27",
+              "type": "text",
+              "uuid": "e3e8ede2-5438-4585-ae03-78a80338f8c2",
+              "disabled": true
+            },
+            {
+              "key": "status",
+              "value": "ttfeutfklnjljrnghu;/oa",
+              "type": "text",
+              "uuid": "c62b0159-2da6-4ecc-b0d6-3422fc273e9f"
+            },
+            {
+              "key": "",
+              "value": "",
+              "type": "text",
+              "uuid": "537cc246-188e-42fa-94a2-ff02d41d9c1d",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/updateProfile",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "updateProfile"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "logout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "2|dUtqdn3CpIz5blekxEzimf4yfpkAFBlVm8IMTDuHfbdc746e",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/logout",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
