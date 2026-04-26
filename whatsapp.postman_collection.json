@@ -35,7 +35,7 @@
             },
             {
               "key": "phone",
-              "value": "0937464500",
+              "value": "0937464508",
               "type": "text",
               "uuid": "404fc3c2-20d1-4b92-899c-f1ebb46a33fc"
             },
@@ -226,7 +226,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://127.0.0.1:8000/storage/users/b2a1b3e1-b560-45b4-9894-bb630d0b8a35.jpg",
+          "raw": "http://127.0.0.1:8000/storage/users/c4b16fa8-e662-4c31-b9c7-05d3c4c2cfb7.jpg",
           "protocol": "http",
           "host": [
             "127",
@@ -238,7 +238,7 @@
           "path": [
             "storage",
             "users",
-            "b2a1b3e1-b560-45b4-9894-bb630d0b8a35.jpg"
+            "c4b16fa8-e662-4c31-b9c7-05d3c4c2cfb7.jpg"
           ]
         }
       },
@@ -269,7 +269,7 @@
             },
             {
               "key": "phone",
-              "value": "0937464500",
+              "value": "0937464508",
               "type": "text",
               "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
             }
@@ -312,13 +312,13 @@
           "formdata": [
             {
               "key": "password",
-              "value": "20055",
+              "value": "123456",
               "type": "text",
               "uuid": "251e681c-e805-4d33-bc38-233ddbe53dad"
             },
             {
               "key": "phone",
-              "value": "0931404805",
+              "value": "0937464505",
               "type": "text",
               "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
             }
@@ -361,13 +361,13 @@
           "formdata": [
             {
               "key": "password",
-              "value": "12345",
+              "value": "123456",
               "type": "text",
               "uuid": "251e681c-e805-4d33-bc38-233ddbe53dad"
             },
             {
               "key": "phone",
-              "value": "0937464505",
+              "value": "0931404805",
               "type": "text",
               "uuid": "9ba0475a-3e6d-4441-9702-90b0f76ceb10"
             }
@@ -399,7 +399,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -447,7 +447,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -512,7 +512,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "5|THzGiqB12RAHfUOaDzVqSITfIWmVTqrZRZzYpeqe08987bc0",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -561,7 +561,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -576,7 +576,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"type_chat\":\"group\",\r\n    \"name\":\"fhfjyt\",\r\n    \"user_ids\": [2,3]\r\n}",
+          "raw": "{\r\n    \"type_chat\":\"group\",\r\n    \"name\":\"fhfjyt\",\r\n    \"user_ids\": [3,2]\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -609,7 +609,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -633,7 +633,7 @@
             },
             {
               "key": "text",
-              "value": "i`m tala",
+              "value": "i`m talalfshl",
               "type": "text",
               "uuid": "62f6b459-a68d-47f1-b9c5-517581afd959"
             },
@@ -675,7 +675,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -717,6 +717,60 @@
       "response": []
     },
     {
+      "name": "delete Message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/deleteMessage?id=3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "deleteMessage"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
       "name": "add reaction for message",
       "request": {
         "auth": {
@@ -724,7 +778,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "5|THzGiqB12RAHfUOaDzVqSITfIWmVTqrZRZzYpeqe08987bc0",
+              "value": "4|O4HHh4Q2KpYS5kQZ0AklF47IhPcdLIGIbFmoUOueb486cb69",
               "type": "string"
             }
           ]
@@ -786,7 +840,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "4|O4HHh4Q2KpYS5kQZ0AklF47IhPcdLIGIbFmoUOueb486cb69",
               "type": "string"
             }
           ]
@@ -839,7 +893,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "value": "4|O4HHh4Q2KpYS5kQZ0AklF47IhPcdLIGIbFmoUOueb486cb69",
               "type": "string"
             }
           ]
@@ -882,7 +936,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "4|O4HHh4Q2KpYS5kQZ0AklF47IhPcdLIGIbFmoUOueb486cb69",
               "type": "string"
             }
           ]
@@ -900,7 +954,7 @@
           "formdata": []
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/hideStory?id=4",
+          "raw": "http://127.0.0.1:8000/api/hideStory?id=1",
           "protocol": "http",
           "host": [
             "127",
@@ -916,8 +970,7 @@
           "query": [
             {
               "key": "id",
-              "value": "4",
-              "type": "text"
+              "value": "1"
             }
           ]
         }
@@ -932,7 +985,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -950,7 +1003,7 @@
           "formdata": [
             {
               "key": "id",
-              "value": "3",
+              "value": "2",
               "type": "text",
               "uuid": "fb60d2ec-71f1-4ea5-a00a-74a4eaf2f9ad"
             },
@@ -997,7 +1050,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1040,7 +1093,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "6|7h2Oss9e8EmmisexcgWRh8a6r6L0lJoZikTfhnFB8ae4d8a9",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1074,8 +1127,7 @@
           "query": [
             {
               "key": "id",
-              "value": "1",
-              "type": "text"
+              "value": "1"
             }
           ]
         }
@@ -1090,7 +1142,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1104,11 +1156,11 @@
           }
         ],
         "body": {
-          "mode": "raw",
-          "raw": ""
+          "mode": "formdata",
+          "formdata": []
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/leaveChat?id=1",
+          "raw": "http://127.0.0.1:8000/api/leaveChat?id=2",
           "protocol": "http",
           "host": [
             "127",
@@ -1124,8 +1176,7 @@
           "query": [
             {
               "key": "id",
-              "value": "1",
-              "type": "text"
+              "value": "2"
             }
           ]
         }
@@ -1140,7 +1191,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1154,7 +1205,7 @@
           }
         ],
         "url": {
-          "raw": "http://127.0.0.1:8000/api/searchChat?name=manal",
+          "raw": "http://127.0.0.1:8000/api/indexChat?name=manal",
           "protocol": "http",
           "host": [
             "127",
@@ -1165,13 +1216,12 @@
           "port": "8000",
           "path": [
             "api",
-            "searchChat"
+            "indexChat"
           ],
           "query": [
             {
               "key": "name",
-              "value": "manal",
-              "type": "text"
+              "value": "manal"
             }
           ]
         }
@@ -1186,7 +1236,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1225,13 +1275,11 @@
           "query": [
             {
               "key": "id",
-              "value": "3",
-              "type": "text"
+              "value": "3"
             },
             {
               "key": "name",
-              "value": "family",
-              "type": "text"
+              "value": "family"
             }
           ]
         }
@@ -1246,7 +1294,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1271,7 +1319,7 @@
           ]
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/updateMessage?id=1",
+          "raw": "http://127.0.0.1:8000/api/updateMessage?message_id=2",
           "protocol": "http",
           "host": [
             "127",
@@ -1286,9 +1334,8 @@
           ],
           "query": [
             {
-              "key": "id",
-              "value": "1",
-              "type": "text"
+              "key": "message_id",
+              "value": "2"
             }
           ]
         }
@@ -1306,7 +1353,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1324,7 +1371,7 @@
           "formdata": []
         },
         "url": {
-          "raw": "http://127.0.0.1:8000/api/searchMessage?chat_id=1&keyWord=how are you?",
+          "raw": "http://127.0.0.1:8000/api/searchMessage?chat_id=3&keyWord=how are you?",
           "protocol": "http",
           "host": [
             "127",
@@ -1340,13 +1387,11 @@
           "query": [
             {
               "key": "chat_id",
-              "value": "1",
-              "type": "text"
+              "value": "3"
             },
             {
               "key": "keyWord",
-              "value": "how are you?",
-              "type": "text"
+              "value": "how are you?"
             }
           ]
         }
@@ -1404,7 +1449,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1443,7 +1488,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1488,7 +1533,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "4|zS04X7095krUjjDDUxZYdfqOIq9u5IWgFM39wU8od441e3b4",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1527,7 +1572,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "6|Cn2ZWFd1UEBLkEA1iXBHIYN2uL8qkOiVsWoouy79ee62a29f",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
               "type": "string"
             }
           ]
@@ -1598,7 +1643,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "2|dUtqdn3CpIz5blekxEzimf4yfpkAFBlVm8IMTDuHfbdc746e",
+              "value": "4|lkJexaoYrmACPHZR7aTPYJwj4Ruj52fN78MPFDwH27129476",
               "type": "string"
             }
           ]
@@ -1628,6 +1673,62 @@
           "path": [
             "api",
             "logout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add favourite message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "6|NFE2DFFjUGlP41KSaWrYPN7UeBhuDnID4hsOtYPH4290923a",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "id",
+              "value": "2",
+              "type": "text",
+              "uuid": "e4e6de15-f4de-443f-a41e-2cef8e55a09d"
+            },
+            {
+              "key": "type",
+              "value": "chat",
+              "type": "text",
+              "uuid": "38af03fd-214f-452f-8e6f-c01729623104"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/addFav",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "addFav"
           ]
         }
       },
