@@ -26,7 +26,6 @@ Route::controller(RegisterController::class)->group(function(){
             Route::post('createChat',[ChatController::class,'storeChat']);
             Route::get('indexChat',[ChatController::class,'indexChat']);
             Route::delete('deleteChat',[ChatController::class,'deleteChat']);
-            Route::get('searchChat',[ChatController::class,'searchChat']);
             Route::post('leaveChat',[ChatController::class,'leaveChat']);
             Route::put('updateChat',[ChatController::class,'updateChat']);
 

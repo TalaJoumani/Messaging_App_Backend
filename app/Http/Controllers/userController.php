@@ -1,20 +1,19 @@
 <?php
 
 namespace App\Http\Controllers;
-
-use App\Models\c;
+use App\Service\UseService;
+use App\Http\Requests\UpdateProfileRequest;
 use Illuminate\Http\Request;
 use App\Models\User;
-use  App\images\ImageUpload;
 
 
 
 class userController extends Controller
 {
 
- protected ImageUpload $imageUpload;
-   public function __construct(ImageUpload $imageUpload){
-    $this->imageUpload=$imageUpload;
+ protected UseService $useService;
+   public function __construct(UseService $useService){
+    $this->useService=$useService;
    }
 
    
@@ -55,30 +54,14 @@ class userController extends Controller
     /**
      * Update the profile.
      */
-    public function update(Request $request)
+    public function update(UpdateProfileRequest $updateProfileRequest)
     {
-        $user=$request->user();
-        $request->validate([
-            'name' => 'sometimes|string|max:255',
-            'brith'=>'sometimes|Date',
-            'profile_photo' => 'sometimes|image|mimes:jpeg,png,jpg,gif',
-            'status'=>'sometimes|string|max:255',
-        ]);
-
-        if($request->hasFile('profile_photo')){
-            if($user->profile_photo){
-                $this->imageUpload->delete($user->profile_photo);//حذف الصورة القديمة من الداتابيز
-            }
-            $path=$this->imageUpload->upload($request->file('profile_photo'),'users');
-            $user->profile_photo=$path;
-            $user->save();
-        }
-
-        $user->update($request->only('name','status','brith'));
+        $user=$this->useService->updateProfile($updateProfileRequest->user(),$updateProfileRequest->validated());
         return response()->json([
             'message'=>'your account update',
             'data'=>$user,
         ],200);
+        
     }
 
     /**
@@ -87,9 +70,7 @@ class userController extends Controller
     public function destroy()
     {
         /** @var \App\Models\User $user */
-        $user=auth('sanctum')->user();
-        $user->tokens()->delete();
-        $user->delete();
+        $user=$this->useService->deleteProfile(auth('sanctum')->user());
         return response()->json([
             'message'=>'your account deleted',
         ]);

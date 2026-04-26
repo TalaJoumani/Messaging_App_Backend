@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('favourites', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained('users')->onDelete('cascade');
-            $table->foreignId('message_id')->constrained('messages')->onDelete('cascade');
+            $table->foreignId('message_id')->nullable()->constrained('messages')->onDelete('cascade');
             $table->foreignId('chat_id')->nullable()->constrained('chats')->onDelete('cascade');
             $table->unique(['user_id','message_id']);
             $table->timestamps();

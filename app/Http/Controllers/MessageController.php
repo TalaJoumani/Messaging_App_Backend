@@ -3,105 +3,46 @@
 namespace App\Http\Controllers;
 
 use App\Models\Message;
-use App\Models\Participants;
-use App\Models\Reactions;
+use App\Http\Requests\DeleteMessageRequest;
+use App\Http\Requests\SendMessageRequest;
+use App\Http\Requests\GetMessageRequest;
+use App\Http\Requests\UpdateMessageRequest;
+use App\Service\MessageService;
 use Illuminate\Http\Request;
 
 class MessageController extends Controller
 {
-    public function sendMessage(Request $request){
-        $request->validate([
-            'chat_id'=>'required|exists:chats,id',
-            'user_receiver'=>'nullable|exists:users,id',
-            'text'=>'required|string',
-        ]);
+     protected MessageService $messageService;
+    public function __construct(MessageService $messageService)
+    {
+        $this->messageService=$messageService;
+    }
 
-        $user_sender=auth('sanctum')->id();
-        $is_participant=Participants::where('chat_id',$request->chat_id)->where('user_id',$user_sender)->exists();
-        if(!$is_participant){
-            return response()->json([
-                'message'=>'you are not authorized to  send messagesin this chat',
-            ],403);
-        }
-        $message=Message::create([
-            'user_sender'=>$user_sender,
-            'user_receiver'=>$request->user_receiver,
-            'chat_id'=>$request->chat_id,
-            'text'=>$request->text,
-            'type'=>'message',
-            'is_read'=>false,
-        ]);
-
-
-        return response()->json([
-            'message'=>'Message sent!',
-            'data'=>$message->load('sender'),
-        ],201);
+    public function sendMessage(SendMessageRequest $sendMessageRequest){
+       $result=$this->messageService->sendMessage($sendMessageRequest->validated());
+       return $result;
     }
 
     //show messages
-    public function getMessage(Request $request){
-        $chatId=$request->query('chat_id');
-        $userId=auth('sanctum')->id();
-        $isParticipant=Participants::where('chat_id',$chatId)->where('user_id',$userId)->exists();
-        if(!$isParticipant){
-            return response()->json([
-                'message'=>'unauthorized',
-            ],403);
-        }
-        $messages=Message::where('chat_id',$chatId)->with(['sender:id,name','reactions.user:id,name'])->latest()->get();
-        Message::where('chat_id',$chatId)->where('user_receiver',$userId)->where('is_read',0)->update(['is_read'=>1]);
-        return response()->json([
-            'message'=>$messages,
-        ]);
+    public function getMessage(GetMessageRequest $getMessageRequest){
+       $result=$this->messageService->getMessage($getMessageRequest->chat_id,auth('sanctum')->id());
+       return $result;
     }
 
 
     //delete message
-    public function deleteMessage(Request $request){
-        $id=$request->query('id');
-        $userId=auth('sanctum')->id();
-        $message=Message::find($id);
-        if(!$message || $message->user_sender!=$userId){
-            return response()->json([
-                'message'=>'unauthorized',
-            ],403);
-        }
-        $message->delete();
-        return response()->json([
-            'message'=>'message deleted',
-        ]);
+    public function deleteMessage(DeleteMessageRequest $deleteMessageRequest){
+       $messageId=$deleteMessageRequest->id;
+       $result=$this->messageService->deleteMessage($messageId,auth('sanctum')->id());
+       return $result;
     }
 
 
 
     //update mesage
-    public function updateMessage(Request $request){
-        $id=$request->query('id');
-        $request->validate([
-             'text'=>'required|string',
-        ]);
-        $userId=auth('sanctum')->id();
-        $message=Message::find($id);
-        if(!$id){
-                return response()->json([
-                'message'=>'you must select message',
-            ]);
-        }
-        if(!$message || $message->user_sender!==$userId){
-            return response()->json([
-                'message'=>'unauthorized',
-            ],403);
-        }
-        $message->update([
-            'text'=>$request->text
-        ]);
-
-            return response()->json([
-                'message'=>'message updated',
-                'data'=>$message,
-            ]);
-
+    public function updateMessage(UpdateMessageRequest $updateMessageRequest){
+       $result=$this->messageService->updateMessage($updateMessageRequest->message_id,$updateMessageRequest->text,auth('sanctum')->id());
+       return $result;
     }
 
 
@@ -111,13 +52,10 @@ class MessageController extends Controller
         $keyWord=$request->query('keyWord');
          if(!$keyWord){
              return response()->json([
-                    'message'=>'you must inter key word',
+                    'message'=>'you must enter key word',
                 ]);
         }
-        $messages=Message::where('chat_id',$chatId)->where('text','like',"%{$keyWord}%")->get();
-
-        return response()->json([
-            'data'=>$messages,
-        ]);
+       $result=$this->messageService->searchMessage($chatId,$keyWord);
+       return $result;
         }
 }
